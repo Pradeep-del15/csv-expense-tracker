@@ -2,7 +2,7 @@
 
 # Personal Expense Tracker with CSV
 
-**Project 03 – Python Programming | InternCircle**
+**Project 03 – Python Programming
 
 ## About
 A beginner-friendly command-line application for recording daily expenses. It saves data persistently in a CSV file, so expenses remain available after closing and restarting the program.
